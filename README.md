@@ -56,6 +56,7 @@ Suggestions and collaborations are more than welcome.🙂 Please open an issue o
 [Scores](https://github.com/guipsamora/pandas_exercises/tree/master/07_Visualization/Scores)  
 [Online Retail](https://github.com/guipsamora/pandas_exercises/tree/master/07_Visualization/Online_Retail)  
 [Tips](https://github.com/guipsamora/pandas_exercises/tree/master/07_Visualization/Tips)  
+[Reference Template](07_Visualization/Reference_Template) — reusable pandas / matplotlib / seaborn EDA template  
 
 ### [Creating Series and DataFrames](https://github.com/guipsamora/pandas_exercises/tree/master/08_Creating_Series_and_DataFrames)  
 [Pokemon](https://github.com/guipsamora/pandas_exercises/tree/master/08_Creating_Series_and_DataFrames/Pokemon)  
